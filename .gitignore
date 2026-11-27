@@ -1,0 +1,5 @@
+targets.csv
+inventory.db
+inventory.db-*
+scans/
+__pycache__/
